@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Starter plugin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Starter plugin</h1>
+
+    <section>
+      <h2>Pick a file</h2>
+      <button id="pick" type="button">Pick a video</button>
+      <p id="picked">Nothing picked yet. A clip sent from the Gallery shows up here too.</p>
+      <video id="preview" controls hidden></video>
+    </section>
+
+    <section>
+      <h2>A preset</h2>
+      <p id="preset-note">Set the preset id in index.html to follow your own preset.</p>
+      <simpligen-install-button preset="your-pack:your-preset"></simpligen-install-button>
+    </section>
+
+    <section>
+      <h2>The app</h2>
+      <button id="version" type="button">Show the SimpliGen version</button>
+    </section>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>

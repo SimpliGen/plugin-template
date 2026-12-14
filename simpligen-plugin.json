@@ -1,0 +1,12 @@
+{
+  "id": "starter-plugin",
+  "name": "Starter plugin",
+  "version": "1.0.0",
+  "author": "Your name",
+  "description": "A small plugin to copy: it picks a file, shows a preset install button and reads the app version.",
+  "icon": "icon.png",
+  "toolkit": "^1.0.0",
+  "entry": "index.html",
+  "permissions": ["files", "presets", "run"],
+  "sendTo": [{ "accepts": "video", "label": "Open in Starter plugin" }]
+}
