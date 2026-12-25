@@ -11,21 +11,86 @@
     <div id="notice" class="notice" role="alert" hidden></div>
 
     <section>
-      <h2>Pick a file</h2>
-      <button id="pick" type="button">Pick a video</button>
-      <p id="picked">Nothing picked yet. A clip sent from the Gallery shows up here too.</p>
-      <video id="preview" controls hidden></video>
+      <h2>A Store preset</h2>
+      <p>JANKU, an anime picture preset, named in the manifest (<code>storePresets</code>) instead of copied into a pack of your own.</p>
+      <simpligen-install-button id="install" preset="anime-pack:anime-janku"></simpligen-install-button>
+      <button id="check" type="button">Check this PC</button>
+      <p id="readiness" hidden></p>
+      <ul id="presets"></ul>
     </section>
 
     <section>
-      <h2>A preset</h2>
-      <p id="preset-note">Set the preset id in index.html to follow your own preset.</p>
-      <simpligen-install-button preset="your-pack:your-preset"></simpligen-install-button>
+      <h2>Run it</h2>
+      <p>On this PC, or in the cloud once you approve the price on SimpliGen's card.</p>
+      <input id="prompt" type="text" placeholder="A prompt" aria-label="Prompt">
+      <simpligen-run-button id="run" preset="anime-pack:anime-janku" media-type="image"></simpligen-run-button>
+      <button id="forget" type="button" class="quiet">Forget the prompt</button>
+      <p id="job" hidden></p>
+      <div id="job-tools" class="row" hidden>
+        <button id="status" type="button">Status</button>
+        <button id="cancel" type="button">Cancel</button>
+        <button id="copy-job" type="button">Copy the job id</button>
+      </div>
+      <img id="result" alt="The result" hidden>
+    </section>
+
+    <section>
+      <h2>A clip</h2>
+      <button id="pick" type="button">Pick a video</button>
+      <p id="picked">Nothing picked yet. A clip sent from the Gallery shows up here too.</p>
+      <video id="preview" controls hidden></video>
+      <div id="clip-tools" class="row" hidden>
+        <button id="probe" type="button">Read it</button>
+        <button id="filmstrip" type="button">Filmstrip</button>
+        <button id="trim" type="button">Keep the first 2 s</button>
+        <button id="save-clip" type="button">Save to the Gallery</button>
+        <button id="unsave-clip" type="button" class="quiet">Take it back</button>
+      </div>
+      <p id="shape" hidden></p>
+      <img id="strip" alt="Frames of the clip" hidden>
+    </section>
+
+    <section>
+      <h2>Cut out a picture</h2>
+      <p id="model">Checking the background removal model.</p>
+      <div class="row">
+        <button id="install-model" type="button" hidden>Install the model</button>
+        <button id="pick-picture" type="button">Pick a picture</button>
+        <button id="cut" type="button" disabled>Cut out</button>
+      </div>
+      <div class="row">
+        <img id="picture" alt="The picture" hidden>
+        <img id="cutout" alt="The cut out" hidden>
+      </div>
+    </section>
+
+    <section>
+      <h2>Your cast</h2>
+      <p id="cast">Reading your characters.</p>
+      <div class="row">
+        <button id="pick-character" type="button">Pick a character</button>
+        <button id="refresh-sheet" type="button" class="quiet">Read the sheet again</button>
+      </div>
+      <img id="sheet" alt="The character's reference sheet" hidden>
+    </section>
+
+    <section>
+      <h2>Files of your own</h2>
+      <textarea id="note" rows="3" aria-label="A note" placeholder="A note, kept in the plugin's own folder"></textarea>
+      <div class="row">
+        <button id="save-note" type="button">Save the note</button>
+        <button id="delete-note" type="button" class="quiet">Delete it</button>
+      </div>
+      <p id="files"></p>
     </section>
 
     <section>
       <h2>The app</h2>
-      <button id="version" type="button">Show the SimpliGen version</button>
+      <div class="row">
+        <button id="version" type="button">Show the SimpliGen version</button>
+        <button id="docs" type="button" class="quiet">Open the plugin guide</button>
+      </div>
+      <p id="language" hidden></p>
     </section>
   </main>
   <script src="main.js"></script>

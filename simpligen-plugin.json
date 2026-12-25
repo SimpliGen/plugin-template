@@ -3,10 +3,11 @@
   "name": "Starter plugin",
   "version": "1.0.0",
   "author": "Your name",
-  "description": "A small plugin to copy: it picks a file, shows a preset install button and reads the app version.",
+  "description": "A plugin to copy that uses every part of the toolkit: a Store preset it installs and runs on this PC or in the cloud, clip tools, background removal, the cast, its own files and storage.",
   "icon": "icon.png",
-  "toolkit": "^1.0.0",
+  "toolkit": "^1.4.0",
   "entry": "index.html",
-  "permissions": ["files", "presets", "run"],
+  "permissions": ["files", "gallery", "presets", "run", "media", "characters", "cloud"],
+  "storePresets": ["anime-pack:anime-janku"],
   "sendTo": [{ "accepts": "video", "label": "Open in Starter plugin" }]
 }
